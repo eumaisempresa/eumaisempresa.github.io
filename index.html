@@ -3,18 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102a43">
-  <meta name="description" content="Explore as trilhas publicadas do Ecossistema EU+.">
+  <meta name="theme-color" content="#0b1726">
+  <meta name="description" content="Explore as trilhas publicadas do Ecossistema EU+ para empreender, desenvolver negócios e aprender gestão.">
   <title>Ecossistema EU+ — Trilhas</title>
   <style>
     :root {
       color-scheme: light;
-      --ink: #102a43;
+      --ink: #10243a;
       --muted: #526579;
       --paper: #f5f7fa;
       --card: #ffffff;
       --line: #d9e2ec;
-      --accent: #087e8b;
+      --navy: #0b1726;
+      --gold: #d8b65a;
     }
     * { box-sizing: border-box; }
     body {
@@ -28,12 +29,12 @@
     .hero {
       padding: 64px 24px 72px;
       color: #fff;
-      background: linear-gradient(135deg, #102a43 0%, #145b70 100%);
+      background: linear-gradient(135deg, #0b1726 0%, #173754 100%);
     }
     .wrap { width: min(100%, 1040px); margin: 0 auto; }
     .eyebrow {
       margin: 0 0 12px;
-      color: #a9e5e5;
+      color: var(--gold);
       font-size: .82rem;
       font-weight: 750;
       letter-spacing: .13em;
@@ -65,7 +66,7 @@
     .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
     .card {
       display: flex;
-      min-height: 210px;
+      min-height: 230px;
       flex-direction: column;
       align-items: flex-start;
       padding: 24px;
@@ -75,16 +76,17 @@
       box-shadow: 0 8px 24px rgb(16 42 67 / 5%);
       transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
     }
-    .card:hover { transform: translateY(-3px); border-color: #9fb3c8; box-shadow: 0 14px 30px rgb(16 42 67 / 10%); }
+    .card:hover { transform: translateY(-3px); border-color: #c5a84f; box-shadow: 0 14px 30px rgb(16 42 67 / 10%); }
     .number {
       display: inline-grid;
       width: 38px;
       height: 38px;
       place-items: center;
       margin-bottom: 18px;
+      border: 1px solid #e6d69a;
       border-radius: 11px;
-      background: #e6f6f5;
-      color: #086b75;
+      background: #fbf6e6;
+      color: #7b5e14;
       font-size: .85rem;
       font-weight: 800;
     }
@@ -95,13 +97,18 @@
       align-items: center;
       gap: 8px;
       margin-top: auto;
-      color: var(--accent);
+      color: #775b13;
       font-weight: 750;
       text-decoration: none;
     }
     .card a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .card a:focus-visible { outline: 3px solid #f0b429; outline-offset: 4px; border-radius: 2px; }
-    footer { padding: 20px 24px 32px; color: var(--muted); text-align: center; font-size: .88rem; }
+    .card a:focus-visible, footer a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+    footer { padding: 24px; background: var(--navy); color: #d7e1eb; text-align: center; font-size: .9rem; }
+    footer p { margin: 5px 0; }
+    footer a { color: var(--gold); font-weight: 750; text-decoration: none; }
+    footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .signature { color: #fff; }
+    .cra { color: #c3d0dc; font-size: .84rem; }
     @media (max-width: 760px) {
       .hero { padding: 48px 22px 56px; }
       main { padding: 32px 22px 48px; }
@@ -132,23 +139,29 @@
       <article class="card">
         <span class="number" aria-hidden="true">01</span>
         <h3>EU+ Empreender</h3>
-        <p>Trilha de formação para empreendedores.</p>
+        <p>Formação para quem está estruturando ou desenvolvendo uma iniciativa empreendedora.</p>
         <a href="https://eumaisempresa.github.io/empreender/" target="_blank" rel="noopener noreferrer">Acessar trilha <span aria-hidden="true">→</span></a>
       </article>
       <article class="card">
         <span class="number" aria-hidden="true">02</span>
         <h3>EU+ Negócio</h3>
-        <p>Conteúdos para desenvolver negócios.</p>
+        <p>Conteúdos práticos de gestão e melhoria para negócios que já estão em operação.</p>
         <a href="https://eumaisempresa.github.io/negocio/" target="_blank" rel="noopener noreferrer">Acessar trilha <span aria-hidden="true">→</span></a>
       </article>
       <article class="card">
         <span class="number" aria-hidden="true">03</span>
         <h3>EU+ Gestor</h3>
-        <p>Conteúdos para quem atua com gestão.</p>
+        <p>Conteúdos de aprendizagem voltados a quem atua com gestão.</p>
         <a href="https://eumaisempresa.github.io/gestor/" target="_blank" rel="noopener noreferrer">Acessar trilha <span aria-hidden="true">→</span></a>
       </article>
     </div>
   </main>
-  <footer><div class="wrap">Ecossistema EU+ · Trilhas de aprendizagem</div></footer>
+  <footer>
+    <div class="wrap">
+      <p><a href="https://www.eumaisempresa.com.br" target="_blank" rel="noopener noreferrer">Ecossistema EU+</a></p>
+      <p class="signature">EU+ Empresa · Bruno Vieira, Administrador</p>
+      <p class="cra">CRA: número a preencher</p>
+    </div>
+  </footer>
 </body>
 </html>

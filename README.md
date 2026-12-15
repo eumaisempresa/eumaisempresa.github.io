@@ -1,11 +1,5 @@
 # Ecossistema EU+
 
-Página inicial que reúne as trilhas publicadas do Ecossistema EU+.
+Homepage estática que reúne as trilhas publicadas do Ecossistema EU+, com links para EU+ Empreender, EU+ Negócio e EU+ Gestor.
 
-## Trilhas
-
-- [EU+ Empreender](https://eumaisempresa.github.io/empreender/)
-- [EU+ Negócio](https://eumaisempresa.github.io/negocio/)
-- [EU+ Gestor](https://eumaisempresa.github.io/gestor/)
-
-A página é um site estático servido pelo GitHub Pages na raiz `https://eumaisempresa.github.io/`.
+A página pública está em <https://eumaisempresa.github.io/> e é publicada pelo GitHub Pages a partir da branch `main`.
