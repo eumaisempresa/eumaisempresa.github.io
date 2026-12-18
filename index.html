@@ -3,165 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1726">
-  <meta name="description" content="Explore as trilhas publicadas do Ecossistema EU+ para empreender, desenvolver negócios e aprender gestão.">
-  <title>Ecossistema EU+ — Trilhas</title>
+  <meta name="theme-color" content="#060e18">
+  <meta name="description" content="Conheça as seis plataformas de formação EU⁺, escolha por contexto e explore os percursos para desenvolver pessoas, negócios, equipes e organizações.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trilhas de Formação EU⁺ | Escolha por contexto">
+  <meta property="og:description" content="Seis plataformas de formação para diferentes momentos de vida, trabalho, liderança e propósito.">
+  <meta property="og:url" content="https://trilhas.eumaisempresa.com.br/">
+  <link rel="canonical" href="https://trilhas.eumaisempresa.com.br/">
+  <title>Trilhas de Formação EU⁺ | Escolha por contexto</title>
   <style>
-    :root {
-      color-scheme: light;
-      --ink: #10243a;
-      --muted: #526579;
-      --paper: #f5f7fa;
-      --card: #ffffff;
-      --line: #d9e2ec;
-      --navy: #0b1726;
-      --gold: #d8b65a;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.55;
-    }
-    .hero {
-      padding: 64px 24px 72px;
-      color: #fff;
-      background: linear-gradient(135deg, #0b1726 0%, #173754 100%);
-    }
-    .wrap { width: min(100%, 1040px); margin: 0 auto; }
-    .eyebrow {
-      margin: 0 0 12px;
-      color: var(--gold);
-      font-size: .82rem;
-      font-weight: 750;
-      letter-spacing: .13em;
-      text-transform: uppercase;
-    }
-    h1 {
-      max-width: 720px;
-      margin: 0;
-      font-size: clamp(2.2rem, 6vw, 4rem);
-      letter-spacing: -.045em;
-      line-height: 1.05;
-    }
-    .intro {
-      max-width: 620px;
-      margin: 20px 0 0;
-      color: #e3eef4;
-      font-size: clamp(1rem, 2vw, 1.15rem);
-    }
-    main { padding: 40px 24px 64px; }
-    .section-heading {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 20px;
-    }
-    h2 { margin: 0; font-size: clamp(1.35rem, 3vw, 1.8rem); letter-spacing: -.025em; }
-    .section-heading p { margin: 0; color: var(--muted); font-size: .95rem; }
-    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-    .card {
-      display: flex;
-      min-height: 230px;
-      flex-direction: column;
-      align-items: flex-start;
-      padding: 24px;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      background: var(--card);
-      box-shadow: 0 8px 24px rgb(16 42 67 / 5%);
-      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
-    }
-    .card:hover { transform: translateY(-3px); border-color: #c5a84f; box-shadow: 0 14px 30px rgb(16 42 67 / 10%); }
-    .number {
-      display: inline-grid;
-      width: 38px;
-      height: 38px;
-      place-items: center;
-      margin-bottom: 18px;
-      border: 1px solid #e6d69a;
-      border-radius: 11px;
-      background: #fbf6e6;
-      color: #7b5e14;
-      font-size: .85rem;
-      font-weight: 800;
-    }
-    .card h3 { margin: 0; font-size: 1.25rem; letter-spacing: -.02em; }
-    .card p { margin: 8px 0 22px; color: var(--muted); font-size: .96rem; }
-    .card a {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: auto;
-      color: #775b13;
-      font-weight: 750;
-      text-decoration: none;
-    }
-    .card a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .card a:focus-visible, footer a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
-    footer { padding: 24px; background: var(--navy); color: #d7e1eb; text-align: center; font-size: .9rem; }
-    footer p { margin: 5px 0; }
-    footer a { color: var(--gold); font-weight: 750; text-decoration: none; }
-    footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .signature { color: #fff; }
-    .cra { color: #c3d0dc; font-size: .84rem; }
-    @media (max-width: 760px) {
-      .hero { padding: 48px 22px 56px; }
-      main { padding: 32px 22px 48px; }
-      .grid { grid-template-columns: 1fr; gap: 14px; }
-      .card { min-height: 0; }
-      .section-heading { display: block; }
-      .section-heading p { margin-top: 6px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
-    }
+    @font-face{font-family:"Cormorant Garamond";src:url("assets/CormorantGaramond-SemiBold-latin.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}
+    :root{color-scheme:light;--night:#060e18;--night2:#0A1624;--gold:#C4974A;--gold2:#D4AA62;--paper:#f7f5ef;--white:#fffefa;--ink:#152236;--muted:#627084;--line:#e2dfd5;--radius:20px;--content:1200px}
+    *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold2);outline-offset:4px;border-radius:5px}.wrap{width:min(var(--content),calc(100% - 44px));margin-inline:auto}.skip-link{position:absolute;left:1rem;top:-5rem;z-index:30;padding:.7rem 1rem;background:var(--white);color:var(--night);border-radius:8px}.skip-link:focus{top:1rem}
+    .site-header{position:relative;z-index:1;background:rgba(6,14,24,.97);color:var(--white);border-bottom:1px solid rgba(196,151,74,.23);backdrop-filter:blur(12px)}.header-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex:0 0 auto}.wordmark{display:inline-flex;align-items:flex-start;justify-content:center;padding:.2em .22em;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:.8;letter-spacing:-.035em;white-space:nowrap}.wordmark sup{position:relative;top:.02em;margin-left:.03em;color:#C4974A;font-size:.42em;line-height:0;vertical-align:super}.wordmark--header{min-width:1.9em;color:#fff;font-size:2.1rem}.wordmark--map{min-height:1.4em;color:#fff;font-size:2.05rem}.wordmark--identity{min-width:64px;min-height:64px;color:var(--night);font-size:1.95rem}.brand-copy{display:grid;line-height:1.18}.brand-copy strong{font-size:.94rem;letter-spacing:.035em}.brand-copy span{color:#c6ced8;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+    .hero{position:relative;isolation:isolate;overflow:hidden;color:var(--white);background:radial-gradient(ellipse at 82% 28%,rgba(57,78,106,.42),transparent 34%),linear-gradient(135deg,var(--night),#101d31 72%,#15243a);padding:74px 0 76px}.hero::before{content:"";position:absolute;z-index:-1;inset:0;background-image:radial-gradient(rgba(196,151,74,.16) .75px,transparent .75px);background-size:27px 27px;mask-image:linear-gradient(90deg,transparent 20%,black 100%);opacity:.32}.hero-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(360px,1.05fr);align-items:center;gap:48px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:.73rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow::before{content:"";width:25px;height:1px;background:currentColor}h1,h2,h3,p{margin-top:0}h1{max-width:660px;margin:17px 0 18px;font:600 clamp(2.65rem,5vw,4.55rem)/1.04 "Cormorant Garamond",Georgia,"Times New Roman",serif;letter-spacing:.01em}h1 em{color:var(--gold2);font-style:normal}.hero-lead{max-width:610px;color:#d2dbe5;font-size:clamp(1.02rem,1.5vw,1.16rem);line-height:1.75}.hero-note{max-width:600px;margin:19px 0 0;padding-left:15px;border-left:2px solid var(--gold);color:#b9c4d1;font-size:.85rem}.hero-hub{width:min(100%,510px);justify-self:end}.front-map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"empreender negocio gestor" "vida core missao" ". executivo .";gap:12px;align-items:stretch}.map-item,.map-core{min-height:82px;display:grid;place-items:center;text-align:center;border-radius:16px}.map-item{position:relative;padding:12px 9px;border:1px solid rgba(196,151,74,.34);background:rgba(255,255,255,.045);color:#f4ecd8;font:500 1.05rem/1.2 "Cormorant Garamond",Georgia,"Times New Roman",serif}.map-item::before{content:"";position:absolute;top:0;left:17px;width:28px;height:2px;background:var(--accent,var(--gold))}.map-item--empreender{grid-area:empreender;--accent:#E8720C}.map-item--negocio{grid-area:negocio;--accent:#C4A265}.map-item--gestor{grid-area:gestor;--accent:#1A5276}.map-item--vida{grid-area:vida;--accent:#4A9BC4}.map-item--missao{grid-area:missao;--accent:#7AAD66}.map-item--executivo{grid-area:executivo;--accent:#C4974A}.map-core{grid-area:core;align-content:center;gap:7px;background:rgba(4,10,19,.44);border:1px solid rgba(196,151,74,.58);box-shadow:0 0 35px rgba(196,151,74,.08);color:#d9e0e7;font-size:.68rem;letter-spacing:.11em;text-transform:uppercase}
+    .section{padding:88px 0}.section--white{background:var(--white)}.section--sand{background:#f1efe8}.section--dark{background:var(--night);color:var(--white)}.section-heading{max-width:780px;margin-bottom:38px}.section-heading .eyebrow{color:#98772e}.section--dark .section-heading .eyebrow{color:var(--gold2)}h2{color:var(--night);margin:13px 0;font:600 clamp(2rem,3.4vw,3rem)/1.12 "Cormorant Garamond",Georgia,"Times New Roman",serif;letter-spacing:.01em}.section--dark h2{color:var(--white)}.section-heading p{max-width:720px;color:var(--muted);margin-bottom:0;font-size:1.02rem}.section--dark .section-heading p{color:#c0cbd7}
+    .identity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.identity-card{display:grid;grid-template-columns:76px 1fr;align-items:start;gap:18px;min-height:188px;padding:25px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:0 8px 26px rgba(24,38,58,.035)}.identity-label{color:#8a6a2a;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}.identity-card h3{margin:0 0 8px;color:var(--night);font:500 1.45rem/1.15 Georgia,"Times New Roman",serif}.identity-card p{color:var(--muted);font-size:.92rem;margin-bottom:0}.platform-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.platform-card{min-height:160px;padding:23px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:0 8px 26px rgba(24,38,58,.035)}.platform-card .identity-label{margin-bottom:8px}.platform-card h3{margin:0 0 8px;color:var(--night);font:500 1.32rem/1.2 Georgia,"Times New Roman",serif}.platform-card p{color:var(--muted);font-size:.9rem;margin:0}
+    .tracks-topline{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:34px}.tracks-topline .section-heading{margin-bottom:0}.track-note{flex:0 0 auto;color:#626e7e;font-size:.82rem;max-width:235px;text-align:right}.track-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.track-card{--accent:#b8944d;position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:385px;padding:24px;border:1px solid #e5e0d5;border-radius:var(--radius);background:var(--white);box-shadow:0 6px 21px rgba(24,38,58,.035)}.track-card::before{content:"";position:absolute;left:24px;top:0;width:42px;height:3px;background:var(--accent);border-radius:0 0 4px 4px}.track-card--empreender{--accent:#E8720C}.track-card--negocio{--accent:#C4A265}.track-card--gestor{--accent:#C4974A}.track-card--vida{--accent:#4A9BC4}.track-card--missao{--accent:#7AAD66}.track-card--executivo{--accent:#C4974A}.track-category{color:#687589;font-size:.68rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;margin:0 0 17px}.track-card h3{width:100%;min-height:76px;display:flex;align-items:center;margin:0 0 12px;color:var(--night);font:500 1.58rem/1.13 "DM Sans",Inter,ui-sans-serif,sans-serif;letter-spacing:-.02em}.track-logo img{display:block;width:min(100%,180px);max-height:86px;object-fit:contain;object-position:left center}.track-for{color:#3c4d61;font-size:.88rem;line-height:1.55;margin-bottom:8px}.track-goal{color:var(--muted);font-size:.84rem;line-height:1.55;margin-bottom:16px}.track-stats{display:grid;gap:7px;width:100%;margin-top:auto;padding-top:14px;border-top:1px solid #eeeae1}.track-stats p{margin:0;color:#47566a;font-size:.78rem;line-height:1.45}.track-stats strong{color:var(--night)}.track-status{display:inline-flex;align-items:center;gap:6px;width:fit-content;margin-top:14px;padding:5px 9px;border-radius:999px;background:#f2efe7;color:#5f5949;font-size:.68rem;font-weight:750}.track-status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}.course-list{width:100%;margin-top:10px;border-top:1px dashed #d9d3c5;padding-top:9px}.course-list summary{cursor:pointer;color:#70571f;font-size:.8rem;font-weight:800}.course-list ul{margin:9px 0 0;padding-left:19px;color:#4f5d70;font-size:.78rem;line-height:1.5}.course-list li{padding:3px 0}.track-link{display:inline-flex;align-items:center;gap:9px;margin-top:16px;padding:12px 24px;border:1px solid var(--accent);border-radius:4px;color:var(--accent);text-decoration:none;font-family:"DM Sans",Inter,ui-sans-serif,sans-serif;font-size:.81rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;transition:all .3s ease}.track-link:hover{transform:translateY(-2px);background:var(--accent);color:var(--night)}.track-link span{color:var(--accent)}.track-link:hover span{color:currentColor}.data-note{margin:24px 0 0;padding:17px 19px;border-left:3px solid #c2a052;background:#fbf8ee;color:#596475;font-size:.82rem}
+    .journey-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.journey-card{padding:24px;border:1px solid rgba(196,151,74,.28);border-radius:var(--radius);background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025))}.journey-card h3{color:var(--gold2);font:500 1.32rem/1.2 "DM Sans",Inter,ui-sans-serif,sans-serif;margin:0 0 9px}.journey-card p{color:#d3dce6;font-size:.9rem;margin:0 0 14px}.journey-pills{display:flex;flex-wrap:wrap;gap:7px}.journey-pills span{border:1px solid rgba(255,255,255,.2);padding:5px 9px;border-radius:999px;color:#f1e7ce;font-size:.72rem}.not-sequence{margin:20px 0 0;color:#aeb9c8;font-size:.82rem}
+    .questions-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.question{padding:22px 21px;border-top:1px solid #c9b779}.question h3{color:var(--night);font-size:1.02rem;margin:0 0 8px}.question p{color:var(--muted);font-size:.88rem;margin:0}
+    .how-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:how}.how-step{counter-increment:how;padding:21px;border:1px solid rgba(255,255,255,.13);border-radius:15px;background:rgba(255,255,255,.035)}.how-step::before{content:"0" counter(how);display:block;color:var(--gold2);font:500 1.12rem Georgia,serif;margin-bottom:13px}.how-step h3{color:var(--white);font-size:.98rem;margin:0 0 7px}.how-step p{color:#bdc8d5;font-size:.84rem;margin:0}.step-highlight{margin:10px 0 0!important;padding:8px 10px;border-left:2px solid var(--gold);background:rgba(196,151,74,.09);color:#f1dcae!important;font-size:.79rem!important;font-weight:750}
+    .site-footer{background:#080f1b;color:#d6dde5;padding:30px 0 26px}.footer-top{display:flex;justify-content:space-between;gap:25px;align-items:flex-start}.footer-brand{max-width:480px}.footer-brand strong{display:block;color:var(--white);letter-spacing:.02em;font-size:.92rem}.footer-brand p{margin:7px 0 0;color:#a8b3c0;font-size:.78rem}.footer-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px 17px}.footer-nav a{color:#d8c58e;font-size:.78rem;text-decoration:none}.footer-nav a:hover{text-decoration:underline}.footer-note{margin-top:20px;padding-top:15px;border-top:1px solid rgba(255,255,255,.12);color:#8f9ba9;font-size:.72rem}
+    @media(max-width:960px){.hero-grid{gap:26px}.track-card{padding:21px}.identity-card{padding:21px}}
+    @media(max-width:760px){html{scroll-padding-top:70px}.wrap{width:min(var(--content),calc(100% - 34px))}.header-inner{min-height:66px}.hero{padding:54px 0 58px}.hero-grid{grid-template-columns:1fr;gap:33px}.hero-copy{text-align:center}.hero-copy .eyebrow{justify-content:center}.hero-lead{margin-inline:auto}.hero-hub{width:min(100%,520px);justify-self:center}.section{padding:68px 0}.platform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tracks-topline{align-items:start;flex-direction:column;gap:4px}.track-note{text-align:left;max-width:100%}.track-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.track-card{min-height:410px}.journey-grid{grid-template-columns:1fr 1fr}.questions-grid{grid-template-columns:1fr;gap:5px}.how-grid{grid-template-columns:1fr 1fr}.footer-top{flex-direction:column}.footer-nav{justify-content:flex-start}}
+    @media(max-width:520px){.hero{padding:48px 0 52px}h1{font-size:clamp(2.45rem,11vw,3.6rem)}.front-map{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"core core" "empreender negocio" "gestor vida" "missao executivo";gap:9px}.map-item,.map-core{min-height:67px;font-size:.91rem}.map-core{min-height:84px}.identity-card{grid-template-columns:54px 1fr;gap:13px;padding:18px}.platform-grid{grid-template-columns:1fr}.wordmark--identity{min-width:54px;min-height:54px;font-size:1.6rem}.track-grid,.journey-grid,.how-grid{grid-template-columns:1fr}.track-card{min-height:0}.track-card h3{font-size:1.48rem}.journey-card{padding:20px}.how-step{padding:19px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Ecossistema EU+</p>
-      <h1>Aprender, empreender e crescer.</h1>
-      <p class="intro">Acesse as trilhas de formação publicadas e escolha por onde começar.</p>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Ecossistema EU⁺ · Trilhas de Formação, início"><span class="wordmark wordmark--header" aria-hidden="true">EU<sup>+</sup></span><span class="brand-copy"><strong>Ecossistema EU⁺</strong><span>Trilhas de Formação</span></span></a>
     </div>
   </header>
-  <main class="wrap">
-    <div class="section-heading">
-      <h2>Trilhas publicadas</h2>
-      <p>Escolha uma trilha para explorar o conteúdo.</p>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <span class="number" aria-hidden="true">01</span>
-        <h3>EU+ Empreender</h3>
-        <p>Formação para quem está estruturando ou desenvolvendo uma iniciativa empreendedora.</p>
-        <a href="https://trilhas.eumaisempresa.com.br/empreender/" target="_blank" rel="noopener noreferrer">Acessar trilha <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card">
-        <span class="number" aria-hidden="true">02</span>
-        <h3>EU+ Negócio</h3>
-        <p>Conteúdos práticos de gestão e melhoria para negócios que já estão em operação.</p>
-        <a href="https://trilhas.eumaisempresa.com.br/negocio/" target="_blank" rel="noopener noreferrer">Acessar trilha <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card">
-        <span class="number" aria-hidden="true">03</span>
-        <h3>EU+ Gestor</h3>
-        <p>Conteúdos de aprendizagem voltados a quem atua com gestão.</p>
-        <a href="https://trilhas.eumaisempresa.com.br/gestor/" target="_blank" rel="noopener noreferrer">Acessar trilha <span aria-hidden="true">→</span></a>
-      </article>
-    </div>
+  <main id="conteudo">
+    <section class="hero" id="inicio"><div class="wrap hero-grid">
+      <div class="hero-copy"><span class="eyebrow">Ecossistema EU⁺ · Trilhas de Formação</span><h1>Seu próximo passo começa pelo <em>contexto.</em></h1><p class="hero-lead">Seis plataformas para diferentes momentos de vida, trabalho e propósito. Conheça o foco de cada uma e escolha o ponto de partida que faz sentido para você agora.</p></div>
+      <div class="hero-hub"><div class="front-map" role="img" aria-label="As seis trilhas EU⁺ — Empreender, Negócio, Gestor, Vida, Missão e Executivo — em torno da identidade das Trilhas de Formação"><div class="map-item map-item--empreender">EU⁺ Empreender</div><div class="map-item map-item--negocio">EU⁺ Negócio</div><div class="map-item map-item--gestor">EU⁺ Gestor</div><div class="map-item map-item--vida">EU⁺ Vida</div><div class="map-core"><span class="wordmark wordmark--map" aria-hidden="true">EU<sup>+</sup></span><span>Trilhas de Formação</span></div><div class="map-item map-item--missao">EU⁺ Missão</div><div class="map-item map-item--executivo">EU⁺ Executivo</div></div></div>
+    </div></section>
+    <section class="section section--white" id="projeto"><div class="wrap">
+      <div class="section-heading"><span class="eyebrow">Uma identidade, papéis complementares</span><h2>O EU⁺ soma capacidade ao que cada pessoa e organização já constrói.</h2><p>As Trilhas de Formação fazem parte do Ecossistema EU⁺ e se organizam na relação entre identidade institucional, estrutura e aprendizagem.</p></div>
+      <p>O Ecossistema EU⁺ reúne visão, princípios e capacidades compartilhadas; a EU⁺ Empresa articula soluções para pessoas e organizações. Dentro dessa identidade, seis plataformas de formação atendem a contextos diferentes e complementares:</p><div class="platform-grid"><article class="platform-card"><p class="identity-label">Desenvolvimento humano</p><h3>EU⁺ Vida</h3><p>Para quem quer organizar prioridades, hábitos e planos pessoais com mais clareza e cuidado.</p></article><article class="platform-card"><p class="identity-label">Ideias e novos projetos</p><h3>EU⁺ Empreender</h3><p>Para quem está tirando uma ideia do papel, entendendo o mercado e estruturando uma iniciativa viável.</p></article><article class="platform-card"><p class="identity-label">Negócio em operação</p><h3>EU⁺ Negócio</h3><p>Para empreendedores e equipes que precisam fortalecer processos, gestão, controle e previsibilidade.</p></article><article class="platform-card"><p class="identity-label">Gestão e execução</p><h3>EU⁺ Gestor</h3><p>Para quem conduz pessoas, equipes e rotinas e quer aprimorar liderança, execução e resultados.</p></article><article class="platform-card"><p class="identity-label">Propósito e impacto</p><h3>EU⁺ Missão</h3><p>Para igrejas, organizações e projetos sociais que buscam organizar sua missão, recursos, governança e continuidade.</p></article><article class="platform-card"><p class="identity-label">Alta liderança</p><h3>EU⁺ Executivo</h3><p>Para profissionais que atuam em decisões estratégicas e querem fortalecer sua capacidade de liderança e condução organizacional.</p></article></div>
+    </div></section>
+    <section class="section section--dark" id="percursos"><div class="wrap">
+      <div class="section-heading"><span class="eyebrow">Percursos possíveis</span><h2>Uma pessoa pode atravessar fases e contextos diferentes.</h2><p>As trilhas não são uma sequência obrigatória. Estes exemplos mostram combinações possíveis, não recomendações universais.</p></div>
+      <div class="journey-grid">
+        <article class="journey-card"><h3>Da ideia à operação</h3><p>Quem está validando uma iniciativa pode começar pela Trilha de Formação Empreender; quando houver um negócio em operação, a Trilha de Formação Negócio pode ajudar a estruturar processos; e a Trilha de Formação Gestor pode fazer sentido ao formar equipe e rotina.</p><div class="journey-pills"><span>Trilha de Formação Empreender</span><span>Trilha de Formação Negócio</span><span>Trilha de Formação Gestor</span></div></article>
+        <article class="journey-card"><h3>Pastor ou liderança comunitária</h3><p>Quem sustenta uma comunidade ou projeto de fé pode explorar a Trilha de Formação Missão para organizar propósito e continuidade, a Trilha de Formação Gestor para fortalecer rotinas e equipe, e a Trilha de Formação Vida para olhar também para prioridades pessoais.</p><div class="journey-pills"><span>Trilha de Formação Missão</span><span>Trilha de Formação Gestor</span><span>Trilha de Formação Vida</span></div></article>
+        <article class="journey-card"><h3>Jovem em crescimento</h3><p>Uma pessoa jovem desenvolvendo autonomia pode começar pela Trilha de Formação Vida para organizar objetivos e hábitos, somar a Trilha de Formação Empreender ao transformar uma ideia em projeto e, mais adiante, explorar a Trilha de Formação Gestor para se preparar para assumir uma equipe.</p><div class="journey-pills"><span>Trilha de Formação Vida</span><span>Trilha de Formação Empreender</span><span>Trilha de Formação Gestor</span></div></article>
+        <article class="journey-card"><h3>Negócio em expansão</h3><p>Quem decide a direção de uma empresa pode combinar a Trilha de Formação Negócio para organizar a operação, a Trilha de Formação Gestor para desenvolver a execução com a equipe e a Trilha de Formação Executiva para ampliar o repertório decisório.</p><div class="journey-pills"><span>Trilha de Formação Negócio</span><span>Trilha de Formação Gestor</span><span>Trilha de Formação Executiva · Liderança</span></div></article>
+
+        <article class="journey-card"><h3>Profissional em transição para liderança</h3><p>Quem assume a condução de pessoas pode usar a Trilha de Formação Vida para organizar prioridades, a Trilha de Formação Gestor para consolidar a rotina da equipe e a Trilha de Formação Executiva para ampliar o repertório de decisão.</p><div class="journey-pills"><span>Trilha de Formação Vida</span><span>Trilha de Formação Gestor</span><span>Trilha de Formação Executiva · Liderança</span></div></article>
+        <article class="journey-card"><h3>Projeto social em busca de continuidade</h3><p>Uma organização de impacto pode recorrer à Trilha de Formação Missão para fortalecer propósito e prestação de contas, à Trilha de Formação Negócio para organizar recursos e operação, e à Trilha de Formação Gestor para dar cadência ao trabalho da equipe.</p><div class="journey-pills"><span>Trilha de Formação Missão</span><span>Trilha de Formação Negócio</span><span>Trilha de Formação Gestor</span></div></article>
+      </div><p class="not-sequence">Você pode começar pela trilha de formação mais próxima da sua necessidade atual e combinar outras ao longo do tempo, conforme seus desafios mudam.</p>
+    </div></section>
+    <section class="section section--white" id="escolha"><div class="wrap">
+      <div class="section-heading"><span class="eyebrow">Escolha por contexto</span><h2>Três perguntas para encontrar um bom ponto de partida.</h2><p>Não é preciso conhecer todas as trilhas. Comece pelo desafio que você quer trabalhar agora.</p></div>
+      <div class="questions-grid"><article class="question"><h3>O que eu quero transformar?</h3><p>Uma ideia, um negócio, uma equipe, minhas prioridades, uma missão ou decisões estratégicas?</p></article><article class="question"><h3>Onde esse desafio aparece?</h3><p>Na vida pessoal, no trabalho, na organização, na comunidade ou em mais de uma dessas dimensões?</p></article><article class="question"><h3>Qual avanço seria útil agora?</h3><p>Escolha uma porta de entrada e explore o catálogo e o foco da plataforma.</p></article></div>
+    </div></section>
+    <section class="section section--sand" id="trilhas"><div class="wrap">
+      <div class="tracks-topline"><div class="section-heading"><span class="eyebrow">Seis trilhas de formação complementares</span><h2>Encontre a formação que conversa com seu momento.</h2><p>Explore o foco de cada plataforma, conheça os cursos apresentados e siga para o percurso que faz sentido para você.</p></div><p class="track-note">Cada trilha informa suas condições de acesso; quando houver código, ele é próprio de cada trilha.</p></div>
+      <div class="track-grid">
+        <article class="track-card track-card--empreender"><p class="track-category">Ideia em operação</p><h3 class="track-logo"><img src="assets/logos/EUmais_empreender__transparente.svg" alt="EU⁺ Empreender" width="3200" height="1520" loading="lazy" decoding="async"></h3><p class="track-for"><strong>Para quem:</strong> empreendedores, criadores e pessoas que estão validando uma iniciativa.</p><p class="track-goal"><strong>Para desenvolver:</strong> transformar uma ideia em uma operação viável, organizada e pronta para avançar.</p><div class="track-stats"><p><strong>Estrutura:</strong> 10 cursos · 7 módulos por curso</p><p><strong>Acesso:</strong> código próprio por e-mail</p></div><details class="course-list"><summary>Ver os 10 cursos</summary><ul><li>Fundamentos do Empreender</li><li>Cliente, Mercado e Oportunidade</li><li>Proposta de Valor e Modelo de Negócio</li><li>Validação e Primeiras Vendas</li><li>Marketing Prático e Presença Digital</li><li>Vendas e Relacionamento com Clientes</li><li>Operação Enxuta e Gestão do Trabalho</li><li>Finanças para Empreendedores</li><li>Formalização, Riscos e Governança</li><li>Tecnologia, IA e Crescimento Sustentável</li></ul></details><a class="track-link" href="https://trilhas.eumaisempresa.com.br/empreender/" aria-label="Acessar a trilha EU⁺ Empreender">Acessar a trilha EU⁺ Empreender <span aria-hidden="true">↗</span></a></article>
+        <article class="track-card track-card--negocio"><p class="track-category">Estrutura empresarial</p><h3 class="track-logo"><img src="assets/logos/EUmais_negocio__transparente.svg" alt="EU⁺ Negócio" width="3200" height="1520" loading="lazy" decoding="async"></h3><p class="track-for"><strong>Para quem:</strong> negócios em operação que precisam de mais organização, controle e previsibilidade.</p><p class="track-goal"><strong>Para desenvolver:</strong> processos, indicadores e decisões com menos centralização.</p><div class="track-stats"><p><strong>Estrutura:</strong> 10 cursos · 7 módulos por curso</p><p><strong>Dedicação estimada:</strong> 70h no percurso</p><p><strong>Acesso:</strong> código próprio por e-mail</p></div><details class="course-list"><summary>Ver os 10 cursos</summary><ul><li>Raio-X da Gestão: diagnóstico do negócio ativo</li><li>Estratégia e Modelo de Negócio</li><li>Clientes e Experiência</li><li>Marketing e Posicionamento</li><li>Vendas e Gestão de Receita</li><li>Finanças, Caixa e Rentabilidade</li><li>Operações e Produtividade</li><li>Pessoas, Liderança e Organização</li><li>Dados, Tecnologia e IA Aplicada</li><li>Governança, Riscos e Crescimento Sustentável</li></ul></details><a class="track-link" href="https://trilhas.eumaisempresa.com.br/negocio/" aria-label="Acessar a trilha EU⁺ Negócio">Acessar a trilha EU⁺ Negócio <span aria-hidden="true">↗</span></a></article>
+        <article class="track-card track-card--gestor"><p class="track-category">Gestão e execução</p><h3 class="track-logo"><img src="assets/logos/EUmais_gestor__transparente.svg" alt="EU⁺ Gestor" width="3200" height="1520" loading="lazy" decoding="async"></h3><p class="track-for"><strong>Para quem:</strong> líderes e profissionais que atuam com equipes, rotinas e operações.</p><p class="track-goal"><strong>Para desenvolver:</strong> liderança, processos e práticas mais claras, estáveis e repetíveis.</p><div class="track-stats"><p><strong>Estrutura:</strong> 10 cursos · 7 módulos por curso</p><p><strong>Acesso:</strong> código próprio por e-mail</p></div><details class="course-list"><summary>Ver os 10 cursos</summary><ul><li>Papel e Mandato do Gestor</li><li>Direção e Prioridades</li><li>Execução e Cadência Gerencial</li><li>Desempenho e Resultados</li><li>Decisões Gerenciais e Resolução de Problemas</li><li>Liderança, Perfil e Autoconhecimento</li><li>Delegação, Autonomia e Responsabilização</li><li>Liderança da Mudança</li><li>Governança, Riscos e Ética Gerencial</li><li>Resultados Sustentáveis e Integração Gerencial</li></ul></details><a class="track-link" href="https://trilhas.eumaisempresa.com.br/gestor/" aria-label="Acessar a trilha EU⁺ Gestor">Acessar a trilha EU⁺ Gestor <span aria-hidden="true">↗</span></a></article>
+        <article class="track-card track-card--vida"><p class="track-category">Desenvolvimento humano</p><h3 class="track-logo"><img src="assets/logos/EUmais_vida__transparente.svg" alt="EU⁺ Vida" width="3200" height="1520" loading="lazy" decoding="async"></h3><p class="track-for"><strong>Para quem:</strong> pessoas que desejam reorganizar prioridades, rotinas e desenvolvimento.</p><p class="track-goal"><strong>Para desenvolver:</strong> mais clareza para cuidar do cotidiano, da energia e dos próximos passos.</p><div class="track-stats"><p><strong>Estrutura:</strong> 10 cursos · 7 módulos por curso</p><p><strong>Dedicação estimada:</strong> 90h no percurso</p><p><strong>Acesso:</strong> código próprio por e-mail</p></div><details class="course-list"><summary>Ver os 10 cursos</summary><ul><li>Autoconhecimento e Realidade Pessoal</li><li>Valores e Escolhas Coerentes</li><li>Visão de Vida e Planejamento Pessoal</li><li>Organização Pessoal e Sistemas de Captura</li><li>Tempo, Atenção e Limites Digitais</li><li>Hábitos e Rotina Sustentável</li><li>Comunicação, Vínculos e Acordos Cotidianos</li><li>Aprendizagem e Desenvolvimento Contínuo</li><li>Bem-estar Integral e Cuidado Responsável</li><li>Transições e Plano de Continuidade Pessoal</li></ul></details><a class="track-link" href="https://trilhas.eumaisempresa.com.br/vida/" aria-label="Acessar a trilha EU⁺ Vida">Acessar a trilha EU⁺ Vida <span aria-hidden="true">↗</span></a></article>
+        <article class="track-card track-card--missao"><p class="track-category">Estrutura para o propósito</p><h3 class="track-logo"><img src="assets/logos/EUmais_missao__transparente.svg" alt="EU⁺ Missão" width="3200" height="1520" loading="lazy" decoding="async"></h3><p class="track-for"><strong>Para quem:</strong> igrejas, ministérios, projetos sociais e organizações orientadas por propósito.</p><p class="track-goal"><strong>Para desenvolver:</strong> administração responsável, prestação de contas e continuidade da missão.</p><div class="track-stats"><p><strong>Estrutura:</strong> 10 cursos · 7 módulos por curso</p><p><strong>Dedicação estimada:</strong> 90h no percurso</p><p><strong>Acesso:</strong> código próprio por e-mail</p></div><details class="course-list"><summary>Ver os 10 cursos</summary><ul><li>Propósito e Princípios de Contribuição</li><li>Escuta, Públicos e Necessidades Reais</li><li>Transformação e Impacto da Missão</li><li>Narrativa, Identidade e Posicionamento</li><li>Repertório, Curadoria e Ética do Conteúdo</li><li>Produção, Acessibilidade e Distribuição de Conteúdo</li><li>Comunidade, Redes e Parcerias de Missão</li><li>Governança, Ética e Responsabilidade Institucional</li><li>Sustentabilidade Institucional e Recursos</li><li>Legado, Memória e Continuidade</li></ul></details><a class="track-link" href="https://trilhas.eumaisempresa.com.br/missao/" aria-label="Acessar a trilha EU⁺ Missão">Acessar a trilha EU⁺ Missão <span aria-hidden="true">↗</span></a></article>
+        <article class="track-card track-card--executivo"><p class="track-category">Trilha de Formação Executiva</p><h3 class="track-logo"><img src="assets/logos/EUmais_executivo__transparente.svg" alt="EU⁺ Executivo · Trilha de Formação Executiva" width="3200" height="1520" loading="lazy" decoding="async"></h3><p class="track-for"><strong>Para quem:</strong> profissionais que atuam em decisões estratégicas e conduzem equipes ou organizações.</p><p class="track-goal"><strong>Para desenvolver:</strong> repertório de liderança e capacidade de conduzir decisões e iniciativas organizacionais.</p><div class="track-stats"><p><strong>Estrutura:</strong> 10 cursos · 7 módulos por curso</p><p><strong>Foco:</strong> decisões, gestão e desenvolvimento organizacional</p><p><strong>Acesso:</strong> curso Liderança disponível na página pública</p></div><details class="course-list"><summary>Ver os 10 cursos</summary><ul><li><a href="https://formacaoexecutiva.eumaisempresa.com.br/cursos/lideranca/index.html">Liderança</a> — disponível</li><li>Finanças e Estratégia — em desenvolvimento</li><li>Governança e Carreira — em desenvolvimento</li><li>Operação de Vendas B2B — em desenvolvimento</li><li>Planejamento e Indicadores — em desenvolvimento</li><li>IA na Gestão Executiva — em desenvolvimento</li><li>Negociação e comunicação executiva — em desenvolvimento</li><li>Operações, compras e supply chain no varejo alimentar — em desenvolvimento</li><li>Gestão de mudança e cultura — em desenvolvimento</li><li>Dados e análise para decisão — em desenvolvimento</li></ul></details><p class="track-goal"><strong>Autoavaliação:</strong> a Pirâmide de Competências orienta a entrada e o fechamento da trilha; não é um curso e não possui certificado próprio.</p><a class="track-link" href="https://formacaoexecutiva.eumaisempresa.com.br/cursos/lideranca/index.html" aria-label="Acessar o curso Liderança da trilha EU⁺ Executiva">Acessar curso Liderança <span aria-hidden="true">↗</span></a></article>
+      </div>
+    </div></section>
   </main>
-  <footer>
-    <div class="wrap">
-      <p><a href="https://www.eumaisempresa.com.br" target="_blank" rel="noopener noreferrer">Ecossistema EU+</a></p>
-      <p class="signature">EU+ Empresa · Bruno Vieira, Administrador</p>
-      <p class="cra">CRA: número a preencher</p>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-top"><div class="footer-brand"><strong>Ecossistema EU⁺ · Trilhas de Formação</strong><p>Responsável pela formação: Bruno Vieira · Administrador · CRA-ES 28692</p></div>
+      <nav class="footer-nav" aria-label="Links institucionais e canais oficiais"><a href="https://eumaisempresa.com.br/">Ecossistema EU⁺</a><a href="https://ails.eumaisempresa.com.br/privacidade/">Privacidade e LGPD</a><a href="https://institucional.eumaisempresa.com.br/faleconosco/">Contato institucional</a><a href="mailto:eumaisempresa@gmail.com">E-mail</a><a href="https://wa.me/5527998131806" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/company/eumaisempresa/" rel="noopener">LinkedIn EU⁺</a><a href="https://www.instagram.com/eumaisempresa/" rel="noopener">Instagram EU⁺</a></nav>
+    </div><div class="footer-note">EU⁺ · Formação para desenvolver pessoas, negócios, equipes e organizações.</div>
+  </div></footer>
 </body>
 </html>
